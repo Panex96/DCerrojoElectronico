@@ -2,7 +2,7 @@
 project:
   wokwi_id:     482886057936180225       # Set this to the ID of your Wokwi project (the number from the project's URL)
   title:        "DCerrojoElectronico"      # Project title
-  author:       "Axel Salazar"      # Your name
+  author:       "Axel Orlando Salazar Perez"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Cerrojo Electronico Configurable"      # One line description of what your project does
   language:     "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
