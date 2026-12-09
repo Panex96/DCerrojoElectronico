@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Gets a configurable 3 pin password and sets it to let it pass
 
 ## How to test
 
-Explain how to use your project
+Activate pin 4, set the new password with pin 5-7 and save with pin 8. Press step one time and return everything back to normal, then try the password.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Leds on every out and bidirectional.
