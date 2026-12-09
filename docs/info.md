@@ -13,8 +13,8 @@ Gets a configurable 3 pin password and sets it to let it pass
 
 ## How to test
 
-Activate pin 4, set the new password with pin 5-7 and save with pin 8. Press step one time and return everything back to normal, then try the password.
+Activate pin 4, set the new password with pin 5-7 and save with pin 8. Press step one time and return everything back to normal, then try the password. It should work.
 
 ## External hardware
 
-Leds on every out and bidirectional.
+Leds on every out and bidirectional. To know if the password is correct
